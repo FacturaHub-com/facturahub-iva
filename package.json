@@ -1,0 +1,23 @@
+{
+  "name": "@facturahub/iva",
+  "version": "0.1.0",
+  "description": "IVA e IRPF para facturas en España: tipos 21/10/4, recargo de equivalencia, retención IRPF y desglose. Sin dependencias.",
+  "keywords": ["iva", "irpf", "españa", "spain", "factura", "facturacion", "recargo de equivalencia", "modelo 303", "vat", "tax"],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" } },
+  "files": ["dist"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "license": "MIT",
+  "author": "FacturaHub",
+  "homepage": "https://facturahub.com?utm_source=npm&utm_medium=referral&utm_campaign=iva",
+  "repository": { "type": "git", "url": "git+https://github.com/FacturaHub-com/facturahub-iva.git" },
+  "devDependencies": { "tsup": "^8.0.0", "typescript": "^5.4.0", "vitest": "^1.6.0" }
+}
