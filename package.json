@@ -1,5 +1,5 @@
 {
-  "name": "@facturahub/iva",
+  "name": "facturahub-iva",
   "version": "0.1.0",
   "description": "IVA e IRPF para facturas en España: tipos 21/10/4, recargo de equivalencia, retención IRPF y desglose. Sin dependencias.",
   "keywords": ["iva", "irpf", "españa", "spain", "factura", "facturacion", "recargo de equivalencia", "modelo 303", "vat", "tax"],

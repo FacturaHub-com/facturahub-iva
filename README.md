@@ -1,4 +1,4 @@
-# @facturahub/iva
+# facturahub-iva
 
 **Parte del ecosistema [FacturaHub](https://facturahub.com?utm_source=github&utm_medium=referral&utm_campaign=iva)** — facturación en España, **Verifactu**, **IVA**, **Modelo 303** y automatización fiscal con IA.
 
@@ -7,13 +7,13 @@
 ## Instalación
 
 ```bash
-npm i @facturahub/iva
+npm i facturahub-iva
 ```
 
 ## Uso
 
 ```ts
-import { desgloseFactura, calcularIVA, baseDesdeTotal } from '@facturahub/iva';
+import { desgloseFactura, calcularIVA, baseDesdeTotal } from 'facturahub-iva';
 
 calcularIVA(1000, 21);              // 210
 

@@ -1,4 +1,4 @@
-// @facturahub/iva — IVA e IRPF para facturas en España. 0 dependencias.
+// facturahub-iva — IVA e IRPF para facturas en España. 0 dependencias.
 // Spanish VAT (IVA) and income-tax retention (IRPF) helpers.
 
 /** Tipos de IVA vigentes en España. */
